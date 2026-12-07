@@ -1,11 +1,11 @@
 {
-    "Number":  287,
-    "Message":  "- Improved startup and transitions between the app and background service\r\n- IPC sensor now declare when values are unavailable or couldn\u0027t update\r\n- Time average sensor can now absorb null values in its time window\r\n- Add a count + hidden count for each card section for hidden card discoverability",
+    "Number":  288,
+    "Message":  "- Remove dedicated speed section, speeds are now only available as paired sensors.\r\n- Improve graph editing dialog. Precision (ctrl) or axis-lock (shift) point editing in the graph.\r\n- Hide a whole section properly when all cards are hidden in that section.",
     "Checksums":  {
-                      "FanControl_4_8":  "ED2F978C636BE707F27BFB34687D3321",
-                      "FanControl_10_0":  "8332722510E3D86743FFF01CB9FB12DF",
-                      "FanControl_4_8_Installer":  "27C1BF5F195D16654512D3BFEC5546DC",
-                      "FanControl_10_0_Installer":  "2CEE70C9EAD683E272976265E722C02F",
+                      "FanControl_4_8":  "973588E7C793E72F07C72E7C09A406CC",
+                      "FanControl_10_0":  "C3F5C4B6178FF2864A91B9E07BB43846",
+                      "FanControl_4_8_Installer":  "8203A30A35844ECEE8449B9351A59137",
+                      "FanControl_10_0_Installer":  "C4756BF5B36CE7911D792F3A73520724",
                       "Updater":  "F16A93B6839A4A119FD0C35EDFD9E291"
                   }
 }
