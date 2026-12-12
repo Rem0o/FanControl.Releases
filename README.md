@@ -36,8 +36,12 @@
 
 ## Announcement
 
-- __NEW__: Fan Control can now be started on boot as a service, without any user session.
-- __NEW__: Calibration avoid points: set avoid points if you want your fans to never run in at a specific % that may rattle or emit an annoying noise. 
+- __NEW__: The separate fan speeds section has been removed. Fan speeds can be monitored through their paired controls.
+- __NEW__: The graph editor now supports fine adjustments with Ctrl and axis locking with Shift while dragging points.
+- __NEW__: Paired fan sensors now have explicit None, Default, and Custom states, with the default sensor highlighted in the manual pairing dialog.
+
+- Fan Control can now be started on boot as a service, without any user session.
+- Calibration avoid points: set avoid points if you want your fans to never run in at a specific % that may rattle or emit an annoying noise. 
 
   <img alt="JayzTwoCents - Everyone NEEDS this FREE piece of software... You will thank me!" src="Images/Avoid.png" width="350"/>
 - FanControl, its installer and the updater now have a signed executable, which should help with AVs false flagging.

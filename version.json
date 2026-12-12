@@ -1,11 +1,11 @@
 {
-    "Number":  288,
-    "Message":  "- Remove dedicated speed section, speeds are now only available as paired sensors.\r\n- Improve graph editing dialog. Precision (ctrl) or axis-lock (shift) point editing in the graph.\r\n- Hide a whole section properly when all cards are hidden in that section.",
+    "Number":  289,
+    "Message":  "- Fix .NET 4.8 service startup caused by mismatched dependencies.\r\n- Add explicit state for paired fan sensors: None, Default, Custom.\r\n- Default sensor is now highlited in manual pairing dialog.\r\n- Fixed some UI spacing bugs",
     "Checksums":  {
-                      "FanControl_4_8":  "973588E7C793E72F07C72E7C09A406CC",
-                      "FanControl_10_0":  "C3F5C4B6178FF2864A91B9E07BB43846",
-                      "FanControl_4_8_Installer":  "8203A30A35844ECEE8449B9351A59137",
-                      "FanControl_10_0_Installer":  "C4756BF5B36CE7911D792F3A73520724",
+                      "FanControl_4_8":  "D4D2395FFD36620043B93B218C4CFA6A",
+                      "FanControl_10_0":  "B84D7166E4F6E64CF78B90E0B4B3EF3D",
+                      "FanControl_4_8_Installer":  "E5C4FFCDE3F5E2F3ABAA820E353176F2",
+                      "FanControl_10_0_Installer":  "0C3D0EAE1B945176A8FDC7EA67515A1A",
                       "Updater":  "F16A93B6839A4A119FD0C35EDFD9E291"
                   }
 }
