@@ -1,11 +1,11 @@
 {
-    "Number":  289,
-    "Message":  "- Fix .NET 4.8 service startup caused by mismatched dependencies.\r\n- Add explicit state for paired fan sensors: None, Default, Custom.\r\n- Default sensor is now highlited in manual pairing dialog.\r\n- Fixed some UI spacing bugs",
+    "Number":  290,
+    "Message":  "- Unhandled exceptions can now be silenced until the next app restart.\r\n- Fix some UI elements clipping\r\n- Decrease service start delay\r\n- Add Hawk driver option via LHM",
     "Checksums":  {
-                      "FanControl_4_8":  "D4D2395FFD36620043B93B218C4CFA6A",
-                      "FanControl_10_0":  "B84D7166E4F6E64CF78B90E0B4B3EF3D",
-                      "FanControl_4_8_Installer":  "E5C4FFCDE3F5E2F3ABAA820E353176F2",
-                      "FanControl_10_0_Installer":  "0C3D0EAE1B945176A8FDC7EA67515A1A",
+                      "FanControl_4_8":  "FD970110D21753B2C3D968CC0329F469",
+                      "FanControl_10_0":  "138378CF20A6DC8EBAF014B456D07790",
+                      "FanControl_4_8_Installer":  "B4D2C898A5117906C8D6E50E9EAFFB5C",
+                      "FanControl_10_0_Installer":  "ED8B69DBA3B5A7ADCAAFD1ED1AD7AA98",
                       "Updater":  "F16A93B6839A4A119FD0C35EDFD9E291"
                   }
 }
