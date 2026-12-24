@@ -140,6 +140,7 @@ The plugin system lets you inject any type of sensor into FanControl. See the [P
 | [FanControl.DellWmiPlugin](https://github.com/MoCodesHeavy/FanControl.DellWmiPlugin) | WMI fan control for newer Dell laptops |
 | [FanControl.NzxtHub](https://github.com/sceiler/fancontrol-nzxt) | NZXT Control Hub (`1E71:2022`): five fan-port controls and RPM monitoring |
 | [FanControl.HeatBar](https://github.com/spdweb/HeatBar) | Turns RAM sticks and other addressable RGB into temperature gauges via [OpenRGB](https://openrgb.org) |
+| [FanControl.AmdRaidPlugin](https://github.com/Tostis/FanControl.AMDRaid) | A plugin for FanControl that adds one temperature sensor for each physical disk behind the AMD RAID driver (RAIDXpert2) |
 
 #### Experimental unofficial integrations
 
